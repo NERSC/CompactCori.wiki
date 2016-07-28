@@ -1,3 +1,3 @@
 Welcome to the CompactCori wiki!
 
-More to come soon
+More to come soon ...
